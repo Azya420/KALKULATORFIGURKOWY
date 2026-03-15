@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kalkulator Figurkowy</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <h1>Kalkulator Figurkowy</h1>
+        <p>Szybka wycena figurek RPG na podstawie ustalonego cennika.</p>
+      </header>
+
+      <section class="calculator" aria-label="Kalkulator wyceny">
+        <div class="field">
+          <label for="size">Rozmiar figurki</label>
+          <select id="size"></select>
+        </div>
+
+        <div class="field">
+          <label for="package">Pakiet</label>
+          <select id="package"></select>
+        </div>
+
+        <button id="calculate" type="button">Oblicz wycenę</button>
+      </section>
+
+      <section id="result" class="result" aria-live="polite">
+        <h2>Wynik</h2>
+        <p>Wybierz parametry i kliknij „Oblicz wycenę”.</p>
+      </section>
+
+      <section class="price-list">
+        <h2>Cennik bazowy</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Rozmiar</th>
+              <th>Pakiet</th>
+              <th>Cena / szt.</th>
+              <th>Model / szt.</th>
+              <th>Wydruk / szt.</th>
+            </tr>
+          </thead>
+          <tbody id="price-table"></tbody>
+        </table>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
